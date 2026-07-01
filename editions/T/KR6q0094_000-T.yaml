@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0094/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 永明智覺禪師唯心訣
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T48/T48n2018.xml
+    old_id: T48n2018
+hash: sha256:33ae1a271522782ad0693ef3df82f74f20660baef4051d8c945d6bfd4e5eb6ad
