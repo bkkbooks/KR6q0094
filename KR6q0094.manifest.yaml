@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0094/v1
 canonical_location: https://kanripo.org/bkk/KR6q0094/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 永明智覺禪師唯心訣
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0094_000.yaml, hash: 'sha256:33ae1a271522782ad0693ef3df82f74f20660baef4051d8c945d6bfd4e5eb6ad'}
-  - {seq: 1, filename: KR6q0094_001.yaml, hash: 'sha256:c3722d8153d7ff8f8cfe8e2cc930df3fb20c58c0c9e119fe511eff3175fe1d74'}
+  - {seq: 1, filename: KR6q0094_001.yaml, hash: 'sha256:b2a95354a9219c7dacabe8a4ea043b2ea8fffbe19f10424ee733b26bc348a022'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0094_000.markers.yaml, hash: 'sha256:86aca82b9af3a50d70abfffc0b064ae31e598059869081078a06305a0ffc00e3'}
-  - {seq: 1, role: markers, filename: assets/KR6q0094_001.markers.yaml, hash: 'sha256:63ca09f7de3d0f62693ddf7451559347c4b1ad9bef3915eba1b9110e37763aa2'}
+  - {seq: 1, role: markers, filename: assets/KR6q0094_001.markers.yaml, hash: 'sha256:158375c418ca458cad377663a32026b56894373ba1cc3c0c8caf151c68cb3766'}
 table_of_contents:
 - ref:
     seq: 1
@@ -57,4 +57,7 @@ table_of_contents:
   label: 警世
   type: mulu
   level: 1
-hash: sha256:cea56949d1b5824df62ebc3283b813e1cc11efe7f8c159895c81b56fa32fd366
+hash: sha256:4d3f4f7d16601f3935deb12f443f46e40d8804c56168d820cbfe41e2878a95ee
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
